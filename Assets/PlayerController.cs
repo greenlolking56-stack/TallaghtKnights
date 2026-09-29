@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class PlayerController : MonoBehaviour
 {
@@ -8,6 +9,9 @@ public class PlayerController : MonoBehaviour
     public LayerMask terrainLayer;
     public Rigidbody rb;
     public SpriteRenderer sr;
+    // input from the new Input System
+    private Vector2 moveInput = Vector2.zero;
+    public float hopForce = 5f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -29,23 +33,18 @@ public class PlayerController : MonoBehaviour
                 transform.position = movePos;
             }
         }
-        float x = Input.GetAxis("Horizontal");
-        float y = Input.GetAxis("Vertical");
-        Vector3 moveDir = new Vector3 (x, y, 0);
-        rb.linearVelocity = moveDir * speed;
-
-        if( x != 0 && x> 0)
-        {
+        // movement is handled in FixedUpdate using the input system callbacks (OnMove)
+        // flip sprite based on last horizontal input
+        if (moveInput.x > 0.01f)
             sr.flipX = false;
-        }
-    
-    
-    
-    
-    
-    
-    
-    
-    }
+        else if (moveInput.x < -0.01f)
+            sr.flipX = true;
 
+        
+
+    }
+    void OnHop()
+    {
+        Debug.Log("hop");
+    }
 }
