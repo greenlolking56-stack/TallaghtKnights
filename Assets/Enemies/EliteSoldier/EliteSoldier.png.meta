@@ -1,0 +1,968 @@
+fileFormatVersion: 2
+guid: 3bdfa716cc274381b5a084defaa2e1b5
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EliteSoldier_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 215
+        width: 22
+        height: 39
+      alignment: 9
+      pivot: {x: 0.5455, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a693e534114d139dc730cc2ef8430c
+      internalID: 2671521945691753783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 215
+        width: 22
+        height: 39
+      alignment: 9
+      pivot: {x: 0.5455, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602bffceef61410e88ef055965d94950
+      internalID: -3720958657989204912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 215
+        width: 23
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5652, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3acdd3dd319d4cefbb736d3290eff238
+      internalID: -2875293200062377941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 215
+        width: 23
+        height: 38
+      alignment: 9
+      pivot: {x: 0.5652, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871c23953cea40bc900c8398a572920c
+      internalID: -651203574895259915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Walk_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 173
+        width: 23
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dabe2dae0b6748838554eb57316ff86b
+      internalID: -3026239342489546536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Walk_1
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 173
+        width: 21
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959f5925892040e79cc60aeb8ee0246c
+      internalID: 3102228744887297882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Walk_2
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 173
+        width: 19
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5526, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a83efba0e8047e1a506fd3cdfeddd1a
+      internalID: -172237242060633201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Walk_3
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 173
+        width: 18
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5833, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46857f9849a41ffb274cd58cd3bdde9
+      internalID: -3521289658049934810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Walk_4
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 173
+        width: 19
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc624b092f54e7d9ffd876b1de46b3d
+      internalID: -3470532647126757975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Walk_5
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 173
+        width: 23
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab012bf20b2a480fa2ab85e8274e6105
+      internalID: -3696924657747961324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Walk_6
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 173
+        width: 21
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af2da448fbd6456ba0bcd1d47aafe3a2
+      internalID: -533446135244924212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Walk_7
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 173
+        width: 19
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5526, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5664e5beb2ec47138c77698193ee91bf
+      internalID: -2155044242747779381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Walk_8
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 173
+        width: 18
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5833, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e69cc8ae8b4142bd9c68777cac7d69
+      internalID: 3120064639642359190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Walk_9
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 173
+        width: 19
+        height: 40
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d450c4eeef8c4a6ca338c7724794495b
+      internalID: -2710643736215022197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 132
+        width: 22
+        height: 39
+      alignment: 9
+      pivot: {x: 0.5455, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bcc7f7eda1a4c9d8f37d64f50679fd5
+      internalID: -1146077295382899385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 132
+        width: 23
+        height: 39
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ef9b2d9554469cbaec9e15decbbaf9
+      internalID: -2814409114471009789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 132
+        width: 28
+        height: 36
+      alignment: 9
+      pivot: {x: 0.4464, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a93062b0374e50a40117e3b81c44ad
+      internalID: 4545545051961931231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 132
+        width: 35
+        height: 35
+      alignment: 9
+      pivot: {x: 0.3857, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183d467b6bfc4685862912d42ad66b79
+      internalID: 3977152430548447983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 132
+        width: 38
+        height: 35
+      alignment: 9
+      pivot: {x: 0.3553, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47a61d88d2e4e4288288f7bbec78d26
+      internalID: 2058331227076944944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 132
+        width: 46
+        height: 32
+      alignment: 9
+      pivot: {x: 0.3152, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6178d662a80046eea1b83efd91c9a551
+      internalID: -29024395561433171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Attack_6
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 132
+        width: 46
+        height: 31
+      alignment: 9
+      pivot: {x: 0.4457, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80b25ae5024e42f7b6621959eebb9ee8
+      internalID: -1295574776892591065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Attack_7
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 132
+        width: 63
+        height: 30
+      alignment: 9
+      pivot: {x: 0.7937, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1446f5c0b684783a183a8aba0dff7a1
+      internalID: -3101727527882908677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Attack_8
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 132
+        width: 62
+        height: 30
+      alignment: 9
+      pivot: {x: 0.8065, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03d60df55bb45cbbe76256f270c9192
+      internalID: 926932650219630255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Attack_9
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 132
+        width: 44
+        height: 30
+      alignment: 9
+      pivot: {x: 0.7273, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ae6539eb1f4467b9fa451107572bdc
+      internalID: 4521598660742694689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Attack_10
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 132
+        width: 38
+        height: 31
+      alignment: 9
+      pivot: {x: 0.6711, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307b8997e158484b950e95529bf9d7ad
+      internalID: 1724322089114600135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Attack_11
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 132
+        width: 33
+        height: 35
+      alignment: 9
+      pivot: {x: 0.6212, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 084b38475e2a43c19d0ccf46cd8deb93
+      internalID: 3667843499152960800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Death_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 91
+        width: 23
+        height: 39
+      alignment: 9
+      pivot: {x: 0.5435, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be317ae5e3748e9adff665e1b449ed6
+      internalID: -3261368302312833736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Death_1
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 91
+        width: 22
+        height: 39
+      alignment: 9
+      pivot: {x: 0.5227, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342b5a6c40994d118d247f84ad66caa9
+      internalID: -1568672327019128600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Death_2
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 91
+        width: 21
+        height: 37
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e8d8aab8f44b1390976a3abd02f931
+      internalID: 1698129939222756607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Death_3
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 91
+        width: 24
+        height: 36
+      alignment: 9
+      pivot: {x: 0.4375, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b37ef4047fc45feba5c315838a48a1d
+      internalID: 3167275638275747714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Death_4
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 91
+        width: 27
+        height: 34
+      alignment: 9
+      pivot: {x: 0.4259, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8945a51842ff4829bf7d435022e323a4
+      internalID: -3179840925202370096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Death_5
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 91
+        width: 27
+        height: 32
+      alignment: 9
+      pivot: {x: 0.4074, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c0eb0bd65440b3a92861c3e1d4b96f
+      internalID: 1662464065035944396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Death_6
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 91
+        width: 27
+        height: 29
+      alignment: 9
+      pivot: {x: 0.4074, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a101619c4799405da608a83402739322
+      internalID: 1847965117233160335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Death_7
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 91
+        width: 27
+        height: 26
+      alignment: 9
+      pivot: {x: 0.4259, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb85243e586d44f289756c38e3106da6
+      internalID: 4550346788412366797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Death_8
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 91
+        width: 26
+        height: 22
+      alignment: 9
+      pivot: {x: 0.6538, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448ca6f4bdb84e9e8b507f5b376e859e
+      internalID: -3343233529436053654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Death_9
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 91
+        width: 27
+        height: 15
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4bee809b5574a1e8ee0acfa17351a5b
+      internalID: -2885144659732455170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: EliteSoldier_Death_10
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 91
+        width: 28
+        height: 15
+      alignment: 9
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b87ea506db94b83a7914e478c34dc4b
+      internalID: 367814685389922006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6521223b743e456fba2d99b57008774a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      EliteSoldier_Idle_0: 2671521945691753783
+      EliteSoldier_Idle_1: -3720958657989204912
+      EliteSoldier_Idle_2: -2875293200062377941
+      EliteSoldier_Idle_3: -651203574895259915
+      EliteSoldier_Walk_0: -3026239342489546536
+      EliteSoldier_Walk_1: 3102228744887297882
+      EliteSoldier_Walk_2: -172237242060633201
+      EliteSoldier_Walk_3: -3521289658049934810
+      EliteSoldier_Walk_4: -3470532647126757975
+      EliteSoldier_Walk_5: -3696924657747961324
+      EliteSoldier_Walk_6: -533446135244924212
+      EliteSoldier_Walk_7: -2155044242747779381
+      EliteSoldier_Walk_8: 3120064639642359190
+      EliteSoldier_Walk_9: -2710643736215022197
+      EliteSoldier_Attack_0: -1146077295382899385
+      EliteSoldier_Attack_1: -2814409114471009789
+      EliteSoldier_Attack_2: 4545545051961931231
+      EliteSoldier_Attack_3: 3977152430548447983
+      EliteSoldier_Attack_4: 2058331227076944944
+      EliteSoldier_Attack_5: -29024395561433171
+      EliteSoldier_Attack_6: -1295574776892591065
+      EliteSoldier_Attack_7: -3101727527882908677
+      EliteSoldier_Attack_8: 926932650219630255
+      EliteSoldier_Attack_9: 4521598660742694689
+      EliteSoldier_Attack_10: 1724322089114600135
+      EliteSoldier_Attack_11: 3667843499152960800
+      EliteSoldier_Death_0: -3261368302312833736
+      EliteSoldier_Death_1: -1568672327019128600
+      EliteSoldier_Death_2: 1698129939222756607
+      EliteSoldier_Death_3: 3167275638275747714
+      EliteSoldier_Death_4: -3179840925202370096
+      EliteSoldier_Death_5: 1662464065035944396
+      EliteSoldier_Death_6: 1847965117233160335
+      EliteSoldier_Death_7: 4550346788412366797
+      EliteSoldier_Death_8: -3343233529436053654
+      EliteSoldier_Death_9: -2885144659732455170
+      EliteSoldier_Death_10: 367814685389922006
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
