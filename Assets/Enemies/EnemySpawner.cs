@@ -43,6 +43,9 @@ public class EnemySpawner : MonoBehaviour
     [Header("Debug")]
     [SerializeField] private bool debugLogs = true;
 
+    // Set by an EncounterZone: the spawner then waits for the zone to call Begin().
+    [HideInInspector] public bool controlledByZone;
+
     public int CurrentWave { get; private set; }    // 1-based, 0 = not started
     public int AliveCount => alive.Count;
     public bool Finished { get; private set; }
@@ -63,11 +66,12 @@ public class EnemySpawner : MonoBehaviour
         var pc = FindFirstObjectByType<PlayerController>();
         if (pc != null) player = pc.transform;
 
-        if (startOnSceneStart) Begin();
+        if (startOnSceneStart && !controlledByZone) Begin();
     }
 
     private void Update()
     {
+        if (controlledByZone) return;
         if (!started && player != null && Mathf.Abs(player.position.x - transform.position.x) <= triggerRange)
             Begin();
     }
