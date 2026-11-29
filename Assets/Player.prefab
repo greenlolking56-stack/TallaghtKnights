@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 7276746893718948242}
   - component: {fileID: 3665292205602296050}
   - component: {fileID: 4417730912836615523}
+  - component: {fileID: 5528806641730015521}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -191,8 +192,8 @@ SpriteRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8152106331631892263}
   m_Enabled: 1
-  m_CastShadows: 0
-  m_ReceiveShadows: 0
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
   m_DynamicOccludee: 1
   m_StaticShadowCaster: 0
   m_MotionVectors: 1
@@ -208,7 +209,7 @@ SpriteRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 9dfc825aed78fcd4ba02077103263b40, type: 2}
+  - {fileID: 2100000, guid: af9e09e276cb47b08447c5fe37666b15, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -254,3 +255,24 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   player: {fileID: 8275110764798199018}
+--- !u!114 &5528806641730015521
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8152106331631892263}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 340291e53d0044ecbfb456d4a783e65f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  attackSounds: []
+  jumpSounds: []
+  deathSounds: []
+  footstepSounds: []
+  volume: 0.8
+  footstepVolume: 0.4
+  timeBetweenSteps: 0.35
+  timeBetweenRunSteps: 0.22
+  pitchVariation: 0.1

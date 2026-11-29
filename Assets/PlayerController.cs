@@ -125,11 +125,14 @@ public class PlayerController : MonoBehaviour, IDamageable
     // ------------------------------------------------------------------ Public read-only state
     public event Action<int, int> OnHealthChanged; // (current, max)
     public event Action OnDeath;
+    public event Action OnJump;     // fired when the player jumps (used by PlayerSounds)
+    public event Action OnAttack;   // fired at the start of every swing (used by PlayerSounds)
     public int CurrentHealth { get; private set; }
     public int MaxHealth => maxHealth;
     public bool IsGrounded { get; private set; }
     public bool FacingRight { get; private set; } = true;
     public bool IsDead => state == State.Dead;
+    public bool IsRunning => running;
 
     // ------------------------------------------------------------------ Internals
     private Rigidbody rb;
@@ -398,6 +401,7 @@ public class PlayerController : MonoBehaviour, IDamageable
         Vector3 v = rb.linearVelocity;
         rb.linearVelocity = new Vector3(v.x, jumpForce, v.z);
         SetTrigger(P_Jump);
+        OnJump?.Invoke();
         if (debugLogs) Debug.Log("Jump");
     }
 
@@ -405,6 +409,7 @@ public class PlayerController : MonoBehaviour, IDamageable
 
     private void StartAttack(int step, bool air)
     {
+        OnAttack?.Invoke();
         state = State.Attacking;
         comboStep = step;
         isAirAttack = air;

@@ -51,6 +51,15 @@ public class EncounterZone : MonoBehaviour
 
         if (spawner == null)
             Debug.LogWarning($"[EncounterZone] '{name}' has no EnemySpawner. Drag one into its Spawner slot.", this);
+
+        // Each zone needs its OWN spawner. Duplicating a zone keeps the old spawner in the slot,
+        // so check that no other zone is using the same one.
+        foreach (EncounterZone other in FindObjectsByType<EncounterZone>(FindObjectsSortMode.None))
+        {
+            if (other != this && other.spawner == spawner && spawner != null)
+                Debug.LogError($"[EncounterZone] '{name}' and '{other.name}' use the same spawner '{spawner.name}'. " +
+                               "Give each zone its own spawner.", this);
+        }
     }
 
     void Update()
@@ -77,7 +86,13 @@ public class EncounterZone : MonoBehaviour
         GoArrow.Hide();
 
         // Start the waves and listen for when they're all cleared.
-        if (spawner != null)
+        if (spawner != null && spawner.CurrentWave > 0)
+        {
+            // This spawner was already used by another fight, so it will never send "cleared" again.
+            Debug.LogError($"[EncounterZone] '{name}': spawner '{spawner.name}' was already used. Skipping this fight.", this);
+            EndFight(); // don't trap the player
+        }
+        else if (spawner != null)
         {
             spawner.onAllWavesCleared.AddListener(EndFight);
             spawner.Begin();

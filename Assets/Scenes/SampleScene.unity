@@ -3725,7 +3725,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 518d4ded9d924f98b8735de256f776b3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EncounterZone
-  spawner: {fileID: 1475277512}
+  spawner: {fileID: 1821095203}
   arenaWidth: 7.34
   startDistance: 3
   isFinalZone: 0
@@ -4270,6 +4270,17 @@ Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 9deb27ac39282f5429143560f7a8e2c3, type: 3}
   m_PrefabInstance: {fileID: 1753587004}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1821095203 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7100000000000000103, guid: 4ead02a21c7a4173ab51c48cc61dfaff, type: 3}
+  m_PrefabInstance: {fileID: 1893995006}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 716b916848414eacb0677a1e96479543, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!4 &1868167546 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: a6c654b9c4f86a94a936cd18befc411a, type: 3}

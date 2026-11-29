@@ -46,6 +46,8 @@ public class Enemy : MonoBehaviour, IDamageable
     public bool IsDead => state == State.Dead;
     /// <summary>Fires the moment this enemy's health hits 0 (before the corpse is removed).</summary>
     public event Action<Enemy> Died;
+    /// <summary>Fires when this enemy starts an attack (used by EnemySounds).</summary>
+    public event Action<Enemy> Attacked;
 
     private Rigidbody rb;
     private Collider[] ownColliders;
@@ -234,6 +236,7 @@ public class Enemy : MonoBehaviour, IDamageable
             case State.Idle:  PlayAnim(A_Idle); break;
             case State.Chase: PlayAnim(A_Walk); break;
             case State.Attack:
+                Attacked?.Invoke(this);
                 attackHitDone = false;
                 nextAttackTime = Time.time + attackDuration + attackCooldown;
                 rb.linearVelocity = new Vector3(0f, rb.linearVelocity.y, 0f);
