@@ -180,6 +180,25 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f2c1cad26e0740efb007fd148cc121e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  animator: {fileID: 0}
+  spriteRenderer: {fileID: 0}
+  target: {fileID: 0}
+  spriteFacesLeft: 1
+  moveSpeed: 2
+  depthSpeed: 1.5
+  aggroRange: 10
+  attackDamage: 10
+  attackRange: 1.1
+  depthTolerance: 0.3
+  attackDuration: 0.8
+  attackHitTime: 0.4
+  attackCooldown: 1.2
+  attackKnockback: 3
+  hitboxOffset: {x: 0.7, y: 0.6, z: 0}
+  hitboxSize: {x: 1, y: 1, z: 0.7}
+  maxHealth: 40
+  hitStunTime: 0.35
+  destroyDelay: 2
 --- !u!114 &5528806641730015522
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -192,7 +211,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 373db18e531e4af5bd4c7b58b20fa9cd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  attackSounds: []
-  deathSounds: []
+  attackSounds:
+  - {fileID: 8300000, guid: bd73b5d4986643e4a8ee4ce28fb20a0f, type: 3}
+  deathSounds:
+  - {fileID: 8300000, guid: 09b97e97d4b83384b9bef1f0ef0f159d, type: 3}
   volume: 0.7
   pitchVariation: 0.15
