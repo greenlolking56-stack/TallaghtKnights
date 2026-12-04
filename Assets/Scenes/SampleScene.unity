@@ -2057,7 +2057,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 13c40a98d9f648943a03967bad0823f1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  nextSceneName: 
+  nextSceneName: Credits
 --- !u!65 &638718333
 BoxCollider:
   m_ObjectHideFlags: 0
