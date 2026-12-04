@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 /// <summary>
 /// Data passed along with every hit, so enemies and the player can react the same way.
@@ -115,6 +116,8 @@ public class PlayerController : MonoBehaviour, IDamageable
     [SerializeField] private float invulnerableAfterHit = 0.5f;
     [Tooltip("Hide the sprite this long after dying (the death animation dissolves the character).")]
     [SerializeField] private float hideAfterDeath = 0.6f;
+    [Tooltip("Seconds after dying before the level restarts.")]
+    public float restartTimer = 2.0f;
     [Tooltip("Adds the on-screen health bar automatically if the scene doesn't have one.")]
     [SerializeField] private bool autoCreateHealthBar = true;
 
@@ -568,12 +571,24 @@ public class PlayerController : MonoBehaviour, IDamageable
     }
 
     private float deathTime;
+    private bool isRestarting;
 
     private void UpdateDead()
     {
         // Let the dissolve play, then hide what's left. Hook OnDeath for game over / respawn.
-        if (spriteRenderer != null && Time.time - deathTime >= hideAfterDeath)
+        float timeSinceDeath = Time.time - deathTime;
+
+        if (spriteRenderer != null && timeSinceDeath >= hideAfterDeath)
+        {
             spriteRenderer.enabled = false;
+        }
+
+        // When the restart timer runs out, reload the current level (only once).
+        if (timeSinceDeath >= restartTimer && !isRestarting)
+        {
+            isRestarting = true;
+            SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        }
     }
 
     private void UpdateHurt()
